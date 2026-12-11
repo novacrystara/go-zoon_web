@@ -240,7 +240,7 @@ export default function Contact() {
                 <option value="">Select your role</option>
                 <option value="Restaurant Owner">Restaurant Owner</option>
                 <option value="Rider">Rider</option>
-                <option value="Other">Other</option>
+                <option value="Other">For Customers</option>
               </select>
             </label>
             <label className="grid gap-[7px] text-[#3a4864] text-[12px] font-[850]">
