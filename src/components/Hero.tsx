@@ -32,7 +32,7 @@ export default function Hero() {
           <Link
             href="#contact"
             className="w-full md:w-auto inline-flex items-center justify-center min-h-[54px] px-[28px] rounded-full font-heading font-black text-[16px] leading-none text-white bg-gradient-to-br from-brand-orange to-[#ff6d09] shadow-[0_12px_24px_rgba(255,74,20,0.22)] hover:shadow-[0_12px_28px_rgba(255,74,20,0.35),0_0_20px_rgba(255,74,20,0.15)] hover:scale-104 active:scale-98 transition-all duration-300 ease-out"
-            data-role="Other"
+            data-role="For Customers"
           >
             Join the Waitlist
             <b className="grid place-items-center w-[31px] h-[31px] ml-[13px] rounded-full bg-white text-brand-orange text-[20px] leading-none">→</b>

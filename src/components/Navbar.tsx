@@ -80,7 +80,7 @@ export default function Navbar() {
       <Link 
         href="#contact" 
         className="hidden min-[1121px]:inline-flex items-center justify-center min-h-[48px] xl:min-h-[54px] px-[20px] xl:px-[28px] rounded-full font-heading font-black text-[14px] xl:text-[16px] leading-none text-white bg-gradient-to-br from-brand-orange to-[#ff6d09] shadow-[0_12px_24px_rgba(255,74,20,0.22)] hover:shadow-[0_12px_28px_rgba(255,74,20,0.35),0_0_20px_rgba(255,74,20,0.15)] hover:scale-104 active:scale-98 transition-all duration-300 ease-out"
-        data-role="Other"
+        data-role="For Customers"
       >
         Join the Waitlist
       </Link>
